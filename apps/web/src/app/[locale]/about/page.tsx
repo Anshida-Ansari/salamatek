@@ -263,25 +263,28 @@ export default async function AboutPage({ params }: Props) {
                     <span>{chairman.badge}</span>
                   </div>
 
-                  {/* Brand Monogram Seal */}
-                  <div className="w-20 h-20 sm:w-28 sm:h-28 rounded-2xl sm:rounded-3xl bg-white/10 backdrop-blur-md border border-white/20 p-3 sm:p-3.5 flex items-center justify-center shadow-lg">
-                    <Image
-                      src="/images/logo.png"
-                      alt="Salamatek Crest"
-                      width={80}
-                      height={80}
-                      className="w-full h-full object-contain"
-                    />
-                  </div>
+                  {/* Chairman Portrait & Identity */}
+                  <div className="flex flex-col sm:flex-row sm:items-center lg:flex-col lg:items-stretch gap-5 sm:gap-6">
+                    <div className="relative w-full sm:w-64 md:w-72 lg:w-full aspect-[4/3] rounded-2xl sm:rounded-3xl overflow-hidden border border-white/20 shadow-xl ring-1 ring-white/10 bg-[#08221A] flex-shrink-0">
+                      <Image
+                        src="/images/chairman.jpg"
+                        alt={`${chairman.authorName} — ${chairman.authorRole}`}
+                        fill
+                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 288px, 360px"
+                        className="object-cover object-[50%_20%]"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-[#08221A]/30 via-transparent to-transparent pointer-events-none" />
+                    </div>
 
-                  {/* Chairman Identity */}
-                  <div>
-                    <h3 className="text-xl sm:text-2xl font-serif font-bold text-white tracking-tight">
-                      {chairman.authorName}
-                    </h3>
-                    <p className="text-xs sm:text-sm font-medium text-brand-pale mt-1">
-                      {chairman.authorRole}
-                    </p>
+                    {/* Chairman Identity */}
+                    <div>
+                      <h3 className="text-xl sm:text-2xl font-serif font-bold text-white tracking-tight">
+                        {chairman.authorName}
+                      </h3>
+                      <p className="text-xs sm:text-sm font-medium text-brand-pale mt-1">
+                        {chairman.authorRole}
+                      </p>
+                    </div>
                   </div>
                 </div>
 
