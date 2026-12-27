@@ -407,7 +407,47 @@ export default async function AboutPage({ params }: Props) {
       {/* ── 5. Core Values ───────────────────────────────────────────────── */}
       <CoreValuesSection locale={typedLocale} t={t} />
 
-      {/* ── 6. Awards & Recognition (CBAHI) ──────────────────────────────── */}
+      {/* ── 6. The Salamatek Family ──────────────────────────────────────── */}
+      <section className="bg-white py-12 sm:py-16 md:py-24 border-b border-border" aria-labelledby="team-family-heading">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="max-w-5xl mx-auto">
+            <div className="bg-[#F8FAF9] rounded-3xl sm:rounded-[36px] border border-border/90 shadow-card overflow-hidden">
+              {/* Group Photograph */}
+              <div className="relative w-full aspect-[4/3] sm:aspect-[3/2] bg-surface-mint overflow-hidden">
+                <Image
+                  src="/images/salamatek-family.jpg"
+                  alt={isAr ? 'عائلة سلامتك - فريق مجمع سلامتك الطبي' : 'The Salamatek Family - Salamatek Medical Center team'}
+                  fill
+                  sizes="(max-width: 640px) 100vw, (max-width: 1152px) 92vw, 1024px"
+                  className="object-cover object-[50%_60%]"
+                />
+              </div>
+
+              {/* Heading & Caption */}
+              <div className="px-5 py-7 sm:px-10 sm:py-9 md:py-10 text-center border-t border-border/80 bg-gradient-to-b from-white to-[#F8FAF9]">
+                <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-surface-mint text-brand-dark text-xs font-bold tracking-wider uppercase mb-3">
+                  <Users className="w-3.5 h-3.5 text-brand" />
+                  <span>{isAr ? 'فريقنا' : 'Our People'}</span>
+                </span>
+                <h2
+                  id="team-family-heading"
+                  className="text-2xl sm:text-3xl md:text-4xl font-serif font-bold text-brand-dark leading-tight"
+                >
+                  {isAr ? 'عائلة سلامتك' : 'The Salamatek Family'}
+                </h2>
+                <div className="w-12 h-0.5 bg-brand/40 rounded-full mx-auto my-3.5 sm:my-4" aria-hidden="true" />
+                <p className="text-sm sm:text-base md:text-lg text-text-muted leading-relaxed max-w-2xl mx-auto">
+                  {isAr
+                    ? 'لأكثر من 20 عاماً، فريق واحد متفانٍ — نرعى الأجيال معاً بثقة.'
+                    : 'For over 20 years, one dedicated team — caring for generations, together with trust.'}
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── 7. Awards & Recognition (CBAHI) ──────────────────────────────── */}
       <section className="bg-[#F8FAF9] py-12 sm:py-16 md:py-24 border-b border-border">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-8 sm:mb-12">
@@ -506,7 +546,7 @@ export default async function AboutPage({ params }: Props) {
         </div>
       </section>
 
-      {/* ── 7. Accreditations & Certifications ────────────────────────────── */}
+      {/* ── 8. Accreditations & Certifications ────────────────────────────── */}
       <section id="accreditations-heading" className="bg-white py-12 sm:py-16 md:py-24 border-b border-border">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-8 sm:mb-12">
